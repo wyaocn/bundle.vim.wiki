@@ -25,8 +25,6 @@ sudo ln -s /usr/include/lua5.3 /usr/include/lua
 sudo ln /usr/lib/x86_64-linux-gnu/liblua5.3.so /usr/lib/x86_64-linux-gnu/liblua.so
 
 4. 写一份编译脚本,然后执行它,脚本如下:
-#! /bin/sh
-
 make clean
 
 ./configure \
