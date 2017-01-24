@@ -7,7 +7,7 @@
 sudo apt-get remove vim vim-runtime  vim-tiny vim-common vim-gui-common  
 sudo apt-get purge vim vim-runtime  vim-tiny vim-common vim-gui-common  
 
-1.首先从github上https://github.com/vim/vim.git 拉一份vim的源码下来,我拉的是7.4.2367这个release,也就是7.4的最后一个版本.
+1.首先从github上https://github.com/vim/vim.git 拉一份vim的源码下来,我拉的是https://github.com/vim/vim/archive/v7.4.2367.tar.gz 7.4.2367这个release,也就是7.4的最后一个版本.
 
 2.然后安装各种编译要用到的库:  
 sudo apt-get install \  
