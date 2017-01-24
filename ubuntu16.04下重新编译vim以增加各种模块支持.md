@@ -3,9 +3,9 @@
 系统自带的vim有很多模块都没有安装(通过vim --version查看). 当有些插件依赖这些模块的时候,我们就需要自己重新编译安装vim.
 因为我用的putty,所以没装图形界面相关的特性.
 
-0. 先把现有的vim卸载掉:
-sudo apt-get remove vim vim-runtime  vim-tiny vim-common vim-gui-common
-sudo apt-get purge vim vim-runtime  vim-tiny vim-common vim-gui-common
+0. 先把现有的vim卸载掉:  
+sudo apt-get remove vim vim-runtime  vim-tiny vim-common vim-gui-common  
+sudo apt-get purge vim vim-runtime  vim-tiny vim-common vim-gui-common  
 
 1. 首先从github上https://github.com/vim/vim.git拉一份vim的源码下来,我拉的是7.4.2367这个release,也就是7.4的最后一个版本.
 
